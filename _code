@@ -1,6 +1,6 @@
 #compdef code
 
-# Generated from the help output of Visual Studio Code 1.151.0.
+# Generated from the help output of Visual Studio Code 1.151.1.
 
 _code_node() {
   subs=() opts=() args=()
